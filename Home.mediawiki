@@ -1,0 +1,8 @@
+==Ubuntu build hints==
+* <code>sudo apt-get install build-essential git libvlc-dev qt5-default qtdeclarative5-dev qtdeclarative5-qtquick2-plugin qtdeclarative5-quicklayouts-plugin libqt5qml-graphicaleffects libqt5multimedia5 libqt5multimedia5-plugins qtdeclarative5-qtmultimedia-plugin qtmultimedia5-dev qtcreator</code>
+* <code>sudo /usr/lib/vlc/vlc-cache-gen -f /usr/lib/vlc/plugins</code>
+* <code>git clone --recursive https://github.com/RSATom/QmlVlcDemo.git</code>
+
+
+
+ 
