@@ -1,7 +1,15 @@
+==Windows build hints==
+* Install [http://git-scm.com/download/win Git];
+* Install [http://www.qt.io/download-open-source/ Qt5];
+* Get sources with <code>git clone --recursive https://github.com/RSATom/QmlVlcDemo.git</code>;
+* Run QtCreator and open <code>QmlVlcDemo.pro</code>
+* If you plan build QmlVlcDemo with Visual Studio you have to install [http://download.qt.io/official_releases/vsaddin/  Visual Studio Add-in for Qt5];
+* To open .pro in Visual Studio select from menu: <code>QT5 -> Open Qt Project File (.pro)...</code> and select <code>QmlVlcDemo.pro</code>;
+
 ==Ubuntu build hints==
 * <code>sudo apt-get install build-essential git libvlc-dev qt5-default qtdeclarative5-dev qtdeclarative5-qtquick2-plugin qtdeclarative5-quicklayouts-plugin libqt5qml-graphicaleffects libqt5multimedia5 libqt5multimedia5-plugins qtdeclarative5-qtmultimedia-plugin qtmultimedia5-dev qtcreator</code>
 * <code>sudo /usr/lib/vlc/vlc-cache-gen -f /usr/lib/vlc/plugins</code>
-* <code>git clone --recursive https://github.com/RSATom/QmlVlcDemo.git</code>
+* Get sources with <code>git clone --recursive https://github.com/RSATom/QmlVlcDemo.git</code>
 
 
 
